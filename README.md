@@ -1,5 +1,4 @@
 # Networking-Labs
-Hands-on packet analysis, Wireshark captures, and network security labs.
 Networking & Packet Analysis Labs
 
 Hands-on network traffic captures, protocol analysis, and host firewall configurations completed during my Information Technology and Cybersecurity coursework.
